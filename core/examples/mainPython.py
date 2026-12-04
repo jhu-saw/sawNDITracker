@@ -1,5 +1,7 @@
 #!/usr/bin/env python
 
+# SPDX-License-Identifier: MIT OR LicenseRef-CISST
+
 import os
 import time
 import argparse
